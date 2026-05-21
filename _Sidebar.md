@@ -13,8 +13,9 @@
 ### 📊 Generated Reports
 * [Backstage Compatibility Report](Backstage-Compatibility-Report)
 * [Workspace Status Reports](Workspace-Status-Reports)
-* [Plugin Catalog Index Status](Plugin-Catalog-Index-Status)
   * [main](main)
+* [Plugin Catalog Index Status](Plugin-Catalog-Index-Status)
+  * [main](Plugin-Catalog-Status-main)
 
 ### 📈 Stats
 * **64** workspaces
