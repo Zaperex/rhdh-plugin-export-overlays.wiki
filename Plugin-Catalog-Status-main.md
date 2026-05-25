@@ -1,16 +1,16 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-05-25 13:30 UTC  
-**Source:** [main @ 763b9b5](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-05-25 13:45 UTC  
+**Source:** [main @ d081cad](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.49.4 | **RHDH:** 1.10  
-**Workflow run:** [View run](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/26402909776)  
+**Workflow run:** [View run](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/26403580164)  
 
 ## Summary
 
-| Tier | Total | Passed | Failed | Catalog Index Image | Last Successful Publish |
-|------|-------|--------|--------|---------------------|-------------------------|
-| Supported | 57 | 54 | 3 | [quay.io/my-test-organization/plugin-catalog-index:1.10-bs_1.49.4-763b9b5](https://quay.io/repository/my-test-organization/plugin-catalog-index) | — |
-| Community | 38 | 38 | 0 | [ghcr.io/zaperex/rhdh-plugin-export-overlays/plugin-catalog-index:1.10-bs_1.49.4-763b9b5](https://ghcr.io/zaperex/rhdh-plugin-export-overlays/plugin-catalog-index) | [763b9b5](https://github.com/Zaperex/rhdh-plugin-export-overlays/commit/763b9b5a27e7592b48e8deee6bbfeb264b3f3a06) |
+| Tier | Total | Passed | Failed | Latest Catalog Index Image | Last Successful Publish |
+|------|-------|--------|--------|----------------------------|-------------------------|
+| Supported | 57 | 54 | 3 | — | — |
+| Community | 38 | 38 | 0 | [ghcr.io/zaperex/rhdh-plugin-export-overlays/plugin-catalog-index:1.10-bs_1.49.4-d081cad](https://ghcr.io/zaperex/rhdh-plugin-export-overlays/plugin-catalog-index) | [d081cad](https://github.com/Zaperex/rhdh-plugin-export-overlays/commit/d081cadde6e40053942310fa765dead41f63fe5f) |
 
 ## Supported Catalog
 
@@ -18,9 +18,9 @@
 
 | Plugin | Package | Version | Failed Stage | Reason |
 |--------|---------|---------|--------------|--------|
-| [backstage-community-plugin-catalog-backend-module-pingidentity](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/pingidentity/metadata/backstage-community-plugin-catalog-backend-module-pingidentity.yaml) | `@backstage-community/plugin-catalog-backend-module-pingidentity` | 0.11.1 | Registry Enrich | [Image not found in registry](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/26402909776) |
-| [backstage-community-plugin-catalog-backend-module-scaffolder-relation-processor](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-relation-processor/metadata/backstage-community-plugin-catalog-backend-module-scaffolder-relation-processor.yaml) | `@backstage-community/plugin-catalog-backend-module-scaffolder-relation-processor` | 2.14.2 | Registry Enrich | [Image not found in registry](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/26402909776) |
-| [backstage-community-plugin-scaffolder-backend-module-regex](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-backend-module-regex/metadata/backstage-community-plugin-scaffolder-backend-module-regex.yaml) | `@backstage-community/plugin-scaffolder-backend-module-regex` | 2.15.1 | Registry Enrich | [Image not found in registry](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/26402909776) |
+| [backstage-community-plugin-catalog-backend-module-pingidentity](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/pingidentity/metadata/backstage-community-plugin-catalog-backend-module-pingidentity.yaml) | `@backstage-community/plugin-catalog-backend-module-pingidentity` | 0.11.1 | Registry Enrich | [Image not found in registry](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/26403580164) |
+| [backstage-community-plugin-catalog-backend-module-scaffolder-relation-processor](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-relation-processor/metadata/backstage-community-plugin-catalog-backend-module-scaffolder-relation-processor.yaml) | `@backstage-community/plugin-catalog-backend-module-scaffolder-relation-processor` | 2.14.2 | Registry Enrich | [Image not found in registry](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/26403580164) |
+| [backstage-community-plugin-scaffolder-backend-module-regex](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-backend-module-regex/metadata/backstage-community-plugin-scaffolder-backend-module-regex.yaml) | `@backstage-community/plugin-scaffolder-backend-module-regex` | 2.15.1 | Registry Enrich | [Image not found in registry](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/26403580164) |
 
 ### Passed (54)
 
