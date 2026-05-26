@@ -1,16 +1,16 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-05-26 16:35 UTC  
-**Source:** [main @ af0278f](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-05-26 19:16 UTC  
+**Source:** [main @ 615dba8](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.49.4 | **RHDH:** 1.11  
-**Workflow run:** [View run](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/26461428061)  
+**Workflow run:** [View run](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/26469600453)  
 
 ## Summary
 
 | Tier | Total | Passed | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|--------|----------------------------|-------------------------|
 | Supported | 58 | 57 | 1 | — | — |
-| Community | 38 | 38 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-af0278f](https://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index) | [ba1a2b0](https://github.com/Zaperex/rhdh-plugin-export-overlays/commit/ba1a2b0bbed0354ea08894bac7be1d30f2edfe7a) |
+| Community | 38 | 38 | 0 | [ghcr.io/zaperex/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-615dba8](https://ghcr.io/zaperex/rhdh-plugin-export-overlays/plugin-catalog-index) | [615dba8](https://github.com/Zaperex/rhdh-plugin-export-overlays/commit/615dba87967dcf343f8e23ecbcfe18ebf09759e7) |
 
 ## Supported Catalog
 
@@ -18,7 +18,7 @@
 
 | Plugin | Package | Version | Failed Stage | Reason |
 |--------|---------|---------|--------------|--------|
-| [backstage-plugin-events-backend-module-gitlab](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-events-backend-module-gitlab.yaml) | `@backstage/plugin-events-backend-module-gitlab` | 0.3.10 | Registry Enrich | [Image not found in registry: quay.io/rhdh/backstage-plugin-events-backend-module-gitlab:1.11--0.3.10](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/26461428061) |
+| [backstage-plugin-events-backend-module-gitlab](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-events-backend-module-gitlab.yaml) | `@backstage/plugin-events-backend-module-gitlab` | 0.3.10 | Registry Enrich | [Image not found in registry: quay.io/rhdh/backstage-plugin-events-backend-module-gitlab:1.11--0.3.10](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/26469600453) |
 
 ### Passed (57)
 
