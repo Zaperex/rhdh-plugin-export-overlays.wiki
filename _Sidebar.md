@@ -14,11 +14,12 @@
 * [Backstage Compatibility Report](Backstage-Compatibility-Report)
 * [Workspace Status Reports](Workspace-Status-Reports)
   * [main](main)
+  * [release-1.10](release-1.10)
 * [Plugin Catalog Index Status](Plugin-Catalog-Index-Status)
   * [main](Plugin-Catalog-Status-main)
 
 ### 📈 Stats
-* **64** workspaces
+* **65** workspaces
 * **11** with patches
 
 ### 🔗 External Resources
