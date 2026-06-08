@@ -1,21 +1,29 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-06-08 20:54 UTC  
-**Source:** [main @ 247f1c3](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-06-08 20:59 UTC  
+**Source:** [main @ 61a4fc4](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.49.4 | **RHDH:** 1.11  
 **Catalog index branch:** [catalog-index-main](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/27166173935)  
+**Workflow run:** [View run](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/27166393211)  
 
 ## Summary
 
 | Tier | Total | Passed | Outdated | Excluded | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|----------|----------|--------|----------------------------|-------------------------|
-| Supported | 58 | 58 | 0 | 0 | 0 | — | — |
-| Community | 39 | 39 | 0 | 0 | 0 | — | — |
+| Supported | 58 | 58 | 1 | 0 | 0 | — | — |
+| Community | 39 | 39 | 1 | 0 | 0 | — | — |
 
 ## Supported Catalog
 
-### Passed (58)
+### ⚠️ [Outdated](#plugin-marked-as-outdated) (1)
+
+> These plugins are using an older published tag because the requested version was not found in the registry.
+
+| Plugin | Package | Requested Tag | Resolved Tag | OCI Reference |
+|--------|---------|---------------|--------------|---------------|
+| [backstage-community-plugin-quay-backend](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/quay/metadata/backstage-community-plugin-quay-backend.yaml) | `@backstage-community/plugin-quay-backend` | `bs_1.49.4__1.17.0` | `bs_1.49.4__1.14.0` | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay-backend:bs_1.49.4__1.17.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-quay-backend) |
+
+### Passed (57)
 
 | Plugin | Package | Version | OCI Reference |
 |--------|---------|---------|---------------|
@@ -25,7 +33,6 @@
 | [backstage-community-plugin-catalog-backend-module-pingidentity](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/pingidentity/metadata/backstage-community-plugin-catalog-backend-module-pingidentity.yaml) | `@backstage-community/plugin-catalog-backend-module-pingidentity` | 0.11.1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-catalog-backend-module-pingidentity:bs_1.49.4__0.11.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-catalog-backend-module-pingidentity/913287448?tag=bs_1.49.4__0.11.1) |
 | [backstage-community-plugin-catalog-backend-module-scaffolder-relation-processor](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-relation-processor/metadata/backstage-community-plugin-catalog-backend-module-scaffolder-relation-processor.yaml) | `@backstage-community/plugin-catalog-backend-module-scaffolder-relation-processor` | 2.14.2 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-catalog-backend-module-scaffolder-relation-processor:bs_1.49.4__2.14.2](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-catalog-backend-module-scaffolder-relation-processor/913286439?tag=bs_1.49.4__2.14.2) |
 | [backstage-community-plugin-quay](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/quay/metadata/backstage-community-plugin-quay.yaml) | `@backstage-community/plugin-quay` | 1.32.1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay:bs_1.49.4__1.32.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-quay/916607992?tag=bs_1.49.4__1.32.1) |
-| [backstage-community-plugin-quay-backend](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/quay/metadata/backstage-community-plugin-quay-backend.yaml) | `@backstage-community/plugin-quay-backend` | 1.14.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay-backend:bs_1.49.4__1.14.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-quay-backend/916610001?tag=bs_1.49.4__1.14.0) |
 | [backstage-community-plugin-rbac](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/rbac/metadata/backstage-community-plugin-rbac.yaml) | `@backstage-community/plugin-rbac` | 1.52.4 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-rbac:bs_1.49.4__1.52.4](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-rbac/917104514?tag=bs_1.49.4__1.52.4) |
 | [backstage-community-plugin-scaffolder-backend-module-kubernetes](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-backend-module-kubernetes/metadata/backstage-community-plugin-scaffolder-backend-module-kubernetes.yaml) | `@backstage-community/plugin-scaffolder-backend-module-kubernetes` | 2.17.1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-kubernetes:bs_1.49.4__2.17.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-scaffolder-backend-module-kubernetes/916606218?tag=bs_1.49.4__2.17.1) |
 | [backstage-community-plugin-scaffolder-backend-module-quay](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/quay/metadata/backstage-community-plugin-scaffolder-backend-module-quay.yaml) | `@backstage-community/plugin-scaffolder-backend-module-quay` | 2.18.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-quay:bs_1.49.4__2.18.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-scaffolder-backend-module-quay/916609050?tag=bs_1.49.4__2.18.0) |
@@ -80,7 +87,15 @@
 
 ## Community Catalog
 
-### Passed (39)
+### ⚠️ [Outdated](#plugin-marked-as-outdated) (1)
+
+> These plugins are using an older published tag because the requested version was not found in the registry.
+
+| Plugin | Package | Requested Tag | Resolved Tag | OCI Reference |
+|--------|---------|---------------|--------------|---------------|
+| [backstage-community-plugin-quay-backend](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/quay/metadata/backstage-community-plugin-quay-backend.yaml) | `@backstage-community/plugin-quay-backend` | `bs_1.49.4__1.17.0` | `bs_1.49.4__1.14.0` | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay-backend:bs_1.49.4__1.17.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-quay-backend) |
+
+### Passed (38)
 
 | Plugin | Package | Version | OCI Reference |
 |--------|---------|---------|---------------|
@@ -98,7 +113,6 @@
 | [backstage-community-plugin-lighthouse](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/lighthouse/metadata/backstage-community-plugin-lighthouse.yaml) | `@backstage-community/plugin-lighthouse` | 0.20.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-lighthouse:bs_1.49.4__0.20.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-lighthouse/913286222?tag=bs_1.49.4__0.20.0) |
 | [backstage-community-plugin-nexus-repository-manager](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/nexus-repository-manager/metadata/backstage-community-plugin-nexus-repository-manager.yaml) | `@backstage-community/plugin-nexus-repository-manager` | 1.23.2 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-nexus-repository-manager:bs_1.49.4__1.23.2](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-nexus-repository-manager/913286270?tag=bs_1.49.4__1.23.2) |
 | [backstage-community-plugin-quay](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/quay/metadata/backstage-community-plugin-quay.yaml) | `@backstage-community/plugin-quay` | 1.32.1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay:bs_1.49.4__1.32.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-quay/916607992?tag=bs_1.49.4__1.32.1) |
-| [backstage-community-plugin-quay-backend](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/quay/metadata/backstage-community-plugin-quay-backend.yaml) | `@backstage-community/plugin-quay-backend` | 1.14.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay-backend:bs_1.49.4__1.14.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-quay-backend/916610001?tag=bs_1.49.4__1.14.0) |
 | [backstage-community-plugin-scaffolder-backend-module-quay](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/quay/metadata/backstage-community-plugin-scaffolder-backend-module-quay.yaml) | `@backstage-community/plugin-scaffolder-backend-module-quay` | 2.18.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-quay:bs_1.49.4__2.18.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-scaffolder-backend-module-quay/916609050?tag=bs_1.49.4__2.18.0) |
 | [backstage-community-plugin-scaffolder-backend-module-servicenow](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-backend-module-servicenow/metadata/backstage-community-plugin-scaffolder-backend-module-servicenow.yaml) | `@backstage-community/plugin-scaffolder-backend-module-servicenow` | 2.15.1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-servicenow:bs_1.49.4__2.15.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-scaffolder-backend-module-servicenow/913284054?tag=bs_1.49.4__2.15.1) |
 | [backstage-community-plugin-scaffolder-backend-module-sonarqube](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-backend-module-sonarqube/metadata/backstage-community-plugin-scaffolder-backend-module-sonarqube.yaml) | `@backstage-community/plugin-scaffolder-backend-module-sonarqube` | 2.15.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-sonarqube:bs_1.49.4__2.15.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-scaffolder-backend-module-sonarqube/913284793?tag=bs_1.49.4__2.15.0) |
@@ -178,4 +192,4 @@ If this fallback also fails (no older tag exists), the plugin will instead appea
 > **Note:** This is the same "Image not found" error as above, but detected during the final Catalog Index Generation step rather than during Image Metadata Fetch. It serves as a redundancy check which normally should never happen— if you see this, the image was likely deleted or became unavailable after the metadata fetch stage. Re-run the workflow to see if this persists, as it may be a transient registry issue. The resolution steps are the same as [Image not found in registry](#image-not-found-in-registry).
 
 ---
-*Auto-generated by the [catalog index generation pipeline](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/27166173935)*
+*Auto-generated by the [catalog index generation pipeline](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/27166393211)*
