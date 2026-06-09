@@ -1,19 +1,25 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-06-09 02:51 UTC  
-**Source:** [main @ 6d186bf](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-06-09 14:10 UTC  
+**Source:** [main @ 802232a](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.49.4 | **RHDH:** 1.11  
 **Catalog index branch:** [catalog-index-main](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/27180665219)  
+**Workflow run:** [View run](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/27211540712)  
 
 ## Summary
 
 | Tier | Total | Passed | Outdated | Excluded | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|----------|----------|--------|----------------------------|-------------------------|
-| Supported | 58 | 58 | 1 | 0 | 0 | — | — |
+| Supported | 58 | 57 | 1 | 0 | 1 | — | — |
 | Community | 39 | 39 | 1 | 0 | 0 | — | — |
 
 ## Supported Catalog
+
+### Failed (1)
+
+| Plugin | Package | Version | Failed Stage | Reason |
+|--------|---------|---------|--------------|--------|
+| [backstage-plugin-signals-backend](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-signals-backend.yaml) | `@backstage/plugin-signals-backend` | 0.3.13 | Catalog Index Generation | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-signals-backend:bs_1.49.4__0.3.13](#image-not-found-in-registry) |
 
 ### ⚠️ [Outdated](#plugin-marked-as-outdated) (1)
 
@@ -23,7 +29,7 @@
 |--------|---------|---------------|--------------|---------------|
 | [backstage-community-plugin-quay-backend](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/quay/metadata/backstage-community-plugin-quay-backend.yaml) | `@backstage-community/plugin-quay-backend` | `bs_1.49.4__1.17.0` | `bs_1.49.4__1.14.0` | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay-backend:bs_1.49.4__1.14.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-quay-backend) |
 
-### Passed (57)
+### Passed (56)
 
 | Plugin | Package | Version | OCI Reference |
 |--------|---------|---------|---------------|
@@ -57,7 +63,6 @@
 | [backstage-plugin-scaffolder-backend-module-github](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-scaffolder-backend-module-github.yaml) | `@backstage/plugin-scaffolder-backend-module-github` | 0.9.7 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-github:bs_1.49.4__0.9.7](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-scaffolder-backend-module-github/916763046?tag=bs_1.49.4__0.9.7) |
 | [backstage-plugin-scaffolder-backend-module-gitlab](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-scaffolder-backend-module-gitlab.yaml) | `@backstage/plugin-scaffolder-backend-module-gitlab` | 0.11.4 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-gitlab:bs_1.49.4__0.11.4](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-scaffolder-backend-module-gitlab/916764928?tag=bs_1.49.4__0.11.4) |
 | [backstage-plugin-signals](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-signals.yaml) | `@backstage/plugin-signals` | 0.0.29 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-signals:bs_1.49.4__0.0.29](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-signals/916780109?tag=bs_1.49.4__0.0.29) |
-| [backstage-plugin-signals-backend](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-signals-backend.yaml) | `@backstage/plugin-signals-backend` | 0.3.13 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-signals-backend:bs_1.49.4__0.3.13](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-signals-backend/916781430?tag=bs_1.49.4__0.3.13) |
 | [backstage-plugin-techdocs](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-techdocs.yaml) | `@backstage/plugin-techdocs` | 1.17.2 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-techdocs:bs_1.49.4__1.17.2](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-techdocs/916784315?tag=bs_1.49.4__1.17.2) |
 | [backstage-plugin-techdocs-backend](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-techdocs-backend.yaml) | `@backstage/plugin-techdocs-backend` | 2.1.6 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-techdocs-backend:bs_1.49.4__2.1.6](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-techdocs-backend/916786905?tag=bs_1.49.4__2.1.6) |
 | [backstage-plugin-techdocs-module-addons-contrib](https://github.com/Zaperex/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-techdocs-module-addons-contrib.yaml) | `@backstage/plugin-techdocs-module-addons-contrib` | 1.1.34 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-techdocs-module-addons-contrib:bs_1.49.4__1.1.34](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-techdocs-module-addons-contrib/916789590?tag=bs_1.49.4__1.1.34) |
@@ -192,4 +197,4 @@ If this fallback also fails (no older tag exists), the plugin will instead appea
 > **Note:** This is the same "Image not found" error as above, but detected during the final Catalog Index Generation step rather than during Image Metadata Fetch. It serves as a redundancy check which normally should never happen— if you see this, the image was likely deleted or became unavailable after the metadata fetch stage. Re-run the workflow to see if this persists, as it may be a transient registry issue. The resolution steps are the same as [Image not found in registry](#image-not-found-in-registry).
 
 ---
-*Auto-generated by the [catalog index generation pipeline](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/27180665219)*
+*Auto-generated by the [catalog index generation pipeline](https://github.com/Zaperex/rhdh-plugin-export-overlays/actions/runs/27211540712)*
