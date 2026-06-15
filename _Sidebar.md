@@ -19,7 +19,7 @@
   * [main](Plugin-Catalog-Status-main)
 
 ### 📈 Stats
-* **65** workspaces
+* **64** workspaces
 * **11** with patches
 
 ### 🔗 External Resources

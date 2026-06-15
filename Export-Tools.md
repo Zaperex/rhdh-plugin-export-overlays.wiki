@@ -28,7 +28,7 @@ The export tooling is provided by the `@red-hat-developer-hub/cli` package (spec
 
 | Component | Version |
 |-----------|---------|
-| Backstage | `1.50.4` |
+| Backstage | `1.49.4` |
 | Node.js | `24.14.0` |
 | CLI | `@red-hat-developer-hub/cli@1.10.7` |
 
@@ -122,7 +122,8 @@ When working with Pull Requests, use these comment commands:
 | Command | Action |
 |---------|--------|
 | `/publish` | Build and publish test OCI artifacts |
-| `/smoketest` | Re-run smoke tests (requires prior `/publish`) |
+| `/smoketest` | Re-run smoke tests with the default branch-derived RHDH image (requires prior `/publish`) |
+| `/smoketest <tag>` | Re-run smoke tests with `quay.io/rhdh-community/rhdh:<tag>` (allowlisted tag formats, requires prior `/publish`) |
 
 ### What `/publish` Does
 
