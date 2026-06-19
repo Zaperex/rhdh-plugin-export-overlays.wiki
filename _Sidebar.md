@@ -17,6 +17,7 @@
   * [release-1.10](release-1.10)
 * [Plugin Catalog Index Status](Plugin-Catalog-Index-Status)
   * [main](Plugin-Catalog-Status-main)
+  * [release-1.10](Plugin-Catalog-Status-release-1.10)
 
 ### 📈 Stats
 * **64** workspaces
