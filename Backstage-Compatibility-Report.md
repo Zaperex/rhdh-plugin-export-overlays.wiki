@@ -1,13 +1,12 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.52.0`).
-42 incompatible workspaces, 19 of which are mandatory:
+39 incompatible workspaces, 17 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quickstart) |
 | [workspaces/sonarqube](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/sonarqube) | 1.49.3 | :red_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__sonarqube) |
 | [workspaces/argocd](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/argocd) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__argocd) |
-| [workspaces/homepage](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/homepage) | 1.49.3 | :red_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__homepage) |
 | [workspaces/analytics](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/analytics) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__analytics) |
 | [workspaces/scaffolder-backend-module-kubernetes](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-kubernetes) | 1.49.3 | :red_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scaffolder-backend-module-kubernetes) |
 | [workspaces/adoption-insights](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/adoption-insights) | 1.49.3 | :red_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__adoption-insights) |
@@ -22,7 +21,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/bulk-import](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/bulk-import) | 1.49.3 | :red_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__bulk-import) |
 | [workspaces/tekton](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/tekton) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__tekton) |
 | [workspaces/scorecard](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/scorecard) | 1.49.3 | :red_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scorecard) |
-| [workspaces/orchestrator](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/orchestrator) | 1.49.3 | :red_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__orchestrator) |
 | [workspaces/icon-viewer](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/icon-viewer) | 1.48.3 | :white_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__icon-viewer) |
 | [workspaces/mta](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/mta) | 1.49.4 | :white_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__mta) |
 | [workspaces/apiconnect](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/apiconnect) | 1.49.4 | :white_circle: |  |
@@ -40,7 +38,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/bookmarks](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/bookmarks) | 1.49.2 | :white_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__bookmarks) |
 | [workspaces/theme](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/theme) | 1.49.2 | :white_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__theme) |
 | [workspaces/acs](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/acs) | 1.49.4 | :white_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__acs) |
-| [workspaces/ai-integrations](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/ai-integrations) | 1.45.3 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/ai-integrations/backstage.json) |
 | [workspaces/tech-insights](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/tech-insights) | 1.47.2 | :white_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__tech-insights) |
 | [workspaces/x2a](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/x2a) | 1.45.3 | :white_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__x2a) |
 | [workspaces/env-viewer](https://github.com/Zaperex/rhdh-plugin-export-overlays/tree/main/workspaces/env-viewer) | 1.48.3 | :white_circle: | [Automatic PR](https://github.com/Zaperex/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__env-viewer) |
