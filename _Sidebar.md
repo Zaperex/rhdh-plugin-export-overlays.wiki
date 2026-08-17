@@ -20,7 +20,7 @@
   * [release-1.10](Plugin-Catalog-Status-release-1.10)
 
 ### 📈 Stats
-* **64** workspaces
+* **65** workspaces
 * **10** with patches
 
 ### 🔗 External Resources
