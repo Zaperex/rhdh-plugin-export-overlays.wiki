@@ -1,6 +1,6 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-09-14 12:17 UTC
+**Generated:** 2026-09-16 10:29 UTC
 
 ### Summary
 
